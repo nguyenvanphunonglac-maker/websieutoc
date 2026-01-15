@@ -1,0 +1,132 @@
+/* ========================
+   GLOBAL STYLES & COLORS
+   ======================== */
+
+/* Surf color scheme is defined in index.css */
+
+:root {
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--surf-900);
+  background: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ========================
+   BUTTONS
+   ======================== */
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--surf-600) 0%, var(--surf-700) 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(118, 133, 118, 0.4);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: var(--surf-50);
+  color: var(--surf-800);
+  border: 1px solid var(--surf-200);
+}
+
+.btn-secondary:hover {
+  background: var(--surf-100);
+  border-color: var(--surf-300);
+}
+
+.btn-danger {
+  background: #EF4444;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #DC2626;
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.btn-lg {
+  padding: 16px 32px;
+  font-size: 16px;
+}
+
+/* ========================
+   FORM ELEMENTS
+   ======================== */
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--surf-200);
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s ease;
+  font-family: inherit;
+  color: var(--surf-900);
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--surf-400);
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--surf-600);
+  box-shadow: 0 0 0 3px rgba(118, 133, 118, 0.1);
+}
+
+/* ========================
+   UTILITY CLASSES
+   ======================== */
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: var(--surf-600);
+}

@@ -1,0 +1,93 @@
+.related-products {
+  margin-bottom: 40px;
+}
+
+.related-products h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--surf-900);
+  margin-bottom: 24px;
+}
+
+.carousel-container {
+  position: relative;
+}
+
+.related-carousel {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 8px 0;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.related-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-item {
+  flex: 0 0 300px;
+  min-width: 300px;
+}
+
+@media (max-width: 768px) {
+  .carousel-item {
+    flex: 0 0 280px;
+    min-width: 280px;
+  }
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: 1px solid var(--surf-200);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--surf-700);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.carousel-btn:hover {
+  background: var(--surf-50);
+  border-color: var(--surf-400);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-btn-left {
+  left: -24px;
+}
+
+.carousel-btn-right {
+  right: -24px;
+}
+
+@media (max-width: 1024px) {
+  .carousel-btn-left {
+    left: -16px;
+  }
+
+  .carousel-btn-right {
+    right: -16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-btn {
+    display: none;
+  }
+
+  .related-products h2 {
+    font-size: 20px;
+  }
+}

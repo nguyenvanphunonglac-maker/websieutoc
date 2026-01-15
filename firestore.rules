@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Source codes collection
+    match /sourceCodes/{codeId} {
+      // Cho phép tất cả mọi người đọc
+      allow read: if true;
+      
+      // Chỉ admin đã đăng nhập mới được thêm/sửa/xóa
+      allow create, update, delete: if request.auth != null;
+    }
+  }
+}

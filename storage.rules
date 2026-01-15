@@ -1,0 +1,13 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Thư mục sourceCodes
+    match /sourceCodes/{allPaths=**} {
+      // Cho phép tất cả mọi người đọc
+      allow read: if true;
+      
+      // Chỉ admin đã đăng nhập mới được upload
+      allow write: if request.auth != null;
+    }
+  }
+}
